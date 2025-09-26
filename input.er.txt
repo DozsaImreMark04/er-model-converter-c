@@ -1,0 +1,19 @@
+ENTITÁS Hallgató (
+    neptun_kód:GEG8Y5,
+    név:Dózsa Imre Márk,
+    születési_dátum:2004.12.04,
+    átlag:DECIMAL(3,2)
+)
+
+ENTITÁS Kurzus (
+    kurzus_kód:BP3,
+    név:Programtervezo informatikus,
+    kreditérték:30
+)
+
+KAPCSOLAT Hallgat (
+    Hallgató:1,
+    Kurzus:GE-BP,
+    évfolyam:2023,
+    félév:3
+)
